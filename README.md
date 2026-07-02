@@ -12,6 +12,12 @@ El sistema también incorpora autenticación mediante Google y un módulo admini
 
 ---
 
+# 📖 Plantilla de requerimientos
+
+[Plantilla_Requerimientos_Pokedex_Corregido_DOSW.pdf](docs/Plantilla_Requerimientos_Pokedex_Corregido_DOSW.pdf)
+
+---
+
 # 🚀 Funcionalidades
 
 El sistema ofrece las siguientes funcionalidades:
@@ -43,12 +49,43 @@ El sistema ofrece las siguientes funcionalidades:
 
 # 🎨 Prototipo de Figma
 
+## Inicio de sesión
+
+![Inicio de sesión.png](Images/Inicio%20de%20sesi%C3%B3n.png)
+
+## Pagina de inicio 
+
+![Pagina_Inicio.png](Images/Pagina_Inicio.png)
+
+## Pokedex
+
+![Pokedex.png](Images/Pokedex.png)
+
+## Team Builder
+
+![Team_Builder.png](Images/Team_Builder.png)
+
+## Favorites
+
+![Favorites.png](Images/Favorites.png)
+
+## Competitive
+
+![Competitive.png](Images/Competitive.png)
+
 🔗 **Enlace al prototipo:**
 
-> https://www.figma.com/design/zQ6SMbo6dU85uRDc6W8S0I/PokeData-OS?node-id=3-97&t=LmIkCzTqKpf6dlyY-1
-
+> https://www.figma.com/make/ywyOzOoM3kLX2pYtx4Alzu/PokeData-OS-dise%C3%B1o-web?t=LIYSG6YAoAeswlax-20&fullscreen=1
 
 ---
+
+### Manual de identidad
+
+![Manual de identidad.png](Images/Manual%20de%20identidad.png)
+
+[Manual de identidad POKEDEX.docx](docs/Manual%20de%20identidad%20POKEDEX.docx)
+
+----
 
 **Proyecto PokeData OS**
 
